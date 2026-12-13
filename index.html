@@ -11,8 +11,10 @@
 </head>
 <body>
   <header>
-    <a href="index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
+    <a href="index.html" class="lien-logo">
+      <img src="./images/cartodrone-logo.png" alt="Logo CartoDrone" class="image-logo">
+    </a>    
+    <nav aria-label="Menu principal" class="navigation-principale">
       <ul>
         <li><a href="index.html" aria-current="page">Accueil</a></li>
         <li><a href="pages/cartographie.html">Cartographie</a></li>
@@ -26,18 +28,158 @@
   </header>
 
   <main>
-    <h1>CartoDrone</h1>
-
     <!-- TODO :
       Présentez le projet et son intérêt : à quoi sert ce site, pour qui
       (futurs élèves du cours de pédologie, agriculteurs), ce qu'on y apprend.
       Donnez un accès direct aux trois catégories (cartographie, fosse,
       analyses du sol) et à l'outil de recommandation.
     -->
+    <section class="banniere">
+      <img src="images/vue-aerien.jpg" alt="Vue aérienne de parcelles agricoles" class="banniere-fond">
+      <div class="conteneur">
+        <div class="banniere-texte">
+          <h1>Carto<span>Drone</span></h1>
+          <p class="banniere-sous-titre">Le sol, vu autrement.</p>
+          <p class="banniere-description">
+            Explorez, cartographiez et analysez les sols grâce aux technologies GPS,
+            drone et aux analyses pédologiques.
+          </p>
+          <div class="banniere-boutons">
+            <a href="index.html" class="bouton-vert">Découvrir le projet ↓</a>
+            <a href="pages/cartographie.html" class="bouton-contour">Explorer la cartographie</a>
+          </div>
+        </div>
+        <div class="banniere-visuel">
+          <img src="images/drone-dji-gris.png" alt="Drone de cartographie agricole" class="image-drone">
+        </div>
+      </div>
+    </section>
+    <section class="projet-interet">
+      <div class="conteneur">
+        <div class="carte-presentation">
+          <h2>La technologie au service de la connaissance des sols</h2>
+          <p>
+             Ce site est un outil pédagogique pour les futurs élèves du cours de pédologie et une aide à la décision pour les agriculteurs. Vous y 
+             apprendrez à cartographier un terrain avec un drone et un GPS, à lire un profil de sol et à interpréter des analyses physico-chimiques.
+          </p>
+          <a href="pages/analyses.html" class="bouton-vert">Explorer nos analyses →</a>
+        </div>
+        <div class="entete-section">
+          <h2 class="titre-pilule">PROJET ET INTÉRÊT</h2>
+        </div>
+        <div class="grille-interets">
+          <article class="carte-interet">
+            <img src="images/projet.jpg" alt="Cartographie d'une parcelle" class="image-carte">
+            <span class="etiquette">Pour les élèves</span>
+            <h3>Apprendre pas à pas</h3>
+            <p>
+              Capsules vidéo, explications courtes et liens vers 
+              des ressources pour comprendre la cartographie, une pédologique fosse et l'analyse du sol.
+            </p>
+          </article>
+           <article class="carte-interet">
+            <img src="images/interet.jpg" alt="Agriculteurs observant le sol sur le terrain" class="image-carte">
+            <span class="etiquette">Pour les agriculteurs</span>
+            <h3>Choisir la bonne culture</h3>
+            <p>
+              L'outil indique si une culture peut réussir sur le sol actuel 
+              et quelles quantités d'éléments (azote, phosphore, potassium, carbone…) il faut ajouter.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section-marron">
+      <div class="grille-categories">
+        <article class="element-categorie">
+          <a href="pages/cartographie.html" class="lien-categorie">
+            <img src="images/cartographie.jpg" alt="Vue aérienne cartographie" class="image-ronde">
+            <h3>
+              <img src="images/map.png" alt="Icône map" class="icone-categorie">
+              Cartographie
+            </h3>
+          </a>
+          <p>Relevé GPS et drone de la surface et du relief de la parcelle.</p>
+        </article>
+        <article class="element-categorie">
+          <a href="pages/fosse.html" class="lien-categorie">
+            <img src="images/fosse-pedologique.jpg" alt="Profil d'une fosse pédologique" class="image-ronde">
+            <h3>
+              <img src="images/layers.png" alt="Icône layers" class="icone-categorie">
+              Fosse pédologique
+            </h3>
+          </a>
+          <p>Observer les horizons du sol et leur structure.</p>
+        </article>
+         <article class="element-categorie">
+          <a href="pages/analyses.html" class="lien-categorie">
+            <img src="images/analyse.jpg" alt="Échantillons d'analyses du sol en laboratoire" class="image-ronde">
+            <h3>
+              <img src="images/flask-conical.png" alt="Icône flask-conical" class="icone-categorie">
+              Analyses du sol
+            </h3>
+          </a>
+          <p>pH, matière organique, éléments nutritifs.</p>
+        </article>
+      </div>
+    </section>
+    <section class="section-recommandation">
+      <div class="conteneur">
+        <div class="entete-section">
+          <h2 class="titre-pilule">Quelle culture pour votre sol ?</h2>
+        </div>
+        <div class="grille-recommandation">
+          <div class="texte-recommandation">
+            <p class="accroche-recommandation">
+              Choisissez une culture, découvrez si elle convient et ce qu'il faut ajouter.
+            </p>
+            <a href="pages/recommandation.html" class="bouton-marron">Explorer nos analyses →</a>
+          </div>
+          <div class="visuel-recommandation">
+            <img src="images/champ-céréales.jpg" alt="Champ de céréales au coucher du soleil" class="image-recommandation">
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+    <div class="conteneur">
+      <div class="pied-partenaires">
+        <p class="pied-titre">Écoles &amp; Instituts</p>
+        <div class="logos-partenaires">
+          <img src="images/logo-dfs.png" alt="Logo Digital Farming School" class="logo-partenaire">
+          <img src="images/logo-UM6P-INPHB.png" alt="Logo UM6P et INPHB" class="logo-partenaire">
+        </div>
+      </div>
+      <div class="pied-reseaux">
+        <p class="pied-titre">Suivez CartoDrone sur les réseaux sociaux</p>
+        <div class="liens-reseaux">
+          <img src="images/icones_reseaux_sociaux.png" alt="Les reseaux sociaux" class="icone-reseau">
+        </div>
+      </div>
+      <hr>
+      <div class="pied-bas">
+        <div class="pied-marque">
+          <img src="images/cartodrone-resolution-logo.png" alt="Logo CartoDrone" class="logo-pied">
+          <p class="mentions">
+            CartoDrone · Brief 3 · Décembre 2026 · EBEY JEAN-MARIE MICHEL DADIE
+          </p>
+        </div>
+         <div class="liens-rapides">
+          <h4>Quick links</h4>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="pages/cartographie.html">Cartographie</a></li>
+            <li><a href="pages/fosse.html">Fosse pédologique</a></li>
+            <li><a href="pages/analyses.html">Analyses du sol</a></li>
+            <li><a href="pages/recommandation.html">Recommandation</a></li>
+            <li><a href="pages/a-propos.html">À propos</a></li>
+            <li><a href="pages/contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
   </footer>
 </body>
 </html>
