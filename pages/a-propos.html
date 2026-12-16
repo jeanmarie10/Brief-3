@@ -10,16 +10,18 @@
   <script src="../js/script.js" defer></script>
 </head>
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
+   <header>
+    <a href="../index.html" class="lien-logo">
+      <img src="../images/cartodrone-logo.png" alt="Logo CartoDrone" class="image-logo">
+    </a>    
+    <nav aria-label="Menu principal" class="navigation-principale">
       <ul>
         <li><a href="../index.html">Accueil</a></li>
         <li><a href="cartographie.html">Cartographie</a></li>
         <li><a href="fosse.html">Fosse pédologique</a></li>
         <li><a href="analyses.html">Analyses du sol</a></li>
         <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html" aria-current="page">À propos</a></li>
+        <li><a href="a-propos.html"  aria-current="page">À propos</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
@@ -36,7 +38,47 @@
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+    <div class="conteneur">
+      <div class="pied-partenaires">
+        <p class="pied-titre">Écoles &amp; Instituts</p>
+        <div class="logos-partenaires">
+          <img src="../images/logo-dfs.png" alt="Logo Digital Farming School" class="logo-partenaire">
+          <img src="../images/logo-UM6P-INPHB.png" alt="Logo UM6P et INPHB" class="logo-partenaire">
+        </div>
+      </div>
+      <div class="pied-reseaux">
+        <p class="pied-titre">Suivez CartoDrone sur les réseaux sociaux</p>
+        <div class="liens-reseaux">
+          <a href="#" aria-label="Facebook"><img src="../images/facebook_blanc.png" alt="Facebook" class="icone-reseau"></a>
+          <a href="#" aria-label="X"><img src="../images/x_blanc.png" alt="X" class="icone-reseau"></a>
+          <a href="#" aria-label="YouTube"><img src="../images/youtube_blanc.png" alt="YouTube" class="icone-reseau"></a>
+          <a href="#" aria-label="Instagram"><img src="../images/instagram_blanc.png" alt="Instagram" class="icone-reseau"></a>
+          <a href="#" aria-label="LinkedIn"><img src="../images/discord_blanc.png" alt="Discord" class="icone-reseau"></a>
+          <a href="#" aria-label="TikTok"><img src="../images/tiktok_blanc.png" alt="TikTok" class="icone-reseau"></a>
+        </div>
+      </div>
+      <hr>
+      <div class="pied-bas">
+        <div class="pied-marque">
+          <img src="../images/cartodrone-resolution-logo.png" alt="Logo CartoDrone" class="logo-pied">
+          <p class="mentions">
+            CartoDrone · Brief 3 · Décembre 2026 · EBEY JEAN-MARIE MICHEL DADIE
+          </p>
+        </div>
+         <div class="liens-rapides">
+          <h4>Quick links</h4>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="pages/cartographie.html">Cartographie</a></li>
+            <li><a href="pages/fosse.html">Fosse pédologique</a></li>
+            <li><a href="pages/analyses.html">Analyses du sol</a></li>
+            <li><a href="pages/recommandation.html">Recommandation</a></li>
+            <li><a href="pages/a-propos.html">À propos</a></li>
+            <li><a href="pages/contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
   </footer>
 </body>
 </html>

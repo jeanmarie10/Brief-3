@@ -29,6 +29,7 @@
   --gris-footer: #303030;
   --blanc: #FFFFFF;
   --texte: #4A2C17;
+  --couleur-pied-page: #303030;
 
   --font-texte: "Kameron", sans-serif;
 
@@ -402,6 +403,99 @@ header {
 
 
 /* ===== PIED DE PAGE ===== */
+footer {
+  background-color: var(--couleur-pied-page);
+  color: var(--blanc);
+  padding: 56px 0 42px;
+}
+
+.pied-partenaires,
+.pied-reseaux {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.pied-titre {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--blanc);
+  margin-bottom: 18px;
+}
+
+.logos-partenaires {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+}
+
+.logo-partenaire {
+  height: auto;
+  width: 335px;
+  object-fit: contain;
+}
+
+.liens-reseaux {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+
+.icone-reseau {
+  height: 32px;
+  width: auto;
+  object-fit: contain;
+}
+
+footer hr {
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  margin-bottom: 32px;
+  margin: auto 150px
+}
+
+.pied-bas {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  margin: auto 150px;
+}
+
+.logo-pied {
+  height: auto;
+  width: 200px;
+  object-fit: contain;
+  margin-bottom: 18px;
+}
+
+.mentions {
+  font-size: 16px;
+  color: var(--blanc);
+}
+
+.liens-rapides h4 {
+  font-size: 32px;
+  margin-bottom: 12px;
+  color: var(--blanc);
+}
+
+.liens-rapides ul {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.liens-rapides a {
+  font-size: 16px;
+  color: var(--blanc);
+  transition: color 0.2s ease;
+}
+
+.liens-rapides a:hover {
+  color: var(--vert-clair);
+}
 
 
 /* ===== RESPONSIVE ===== */
