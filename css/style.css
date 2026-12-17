@@ -399,6 +399,91 @@ header {
   border-radius: var(--rayon)
 }
 
+.banniere-apropos {
+  position: relative;
+  min-height: 500px;
+  padding: 90px 150px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+.banniere-apropos::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(18, 22, 12, 0.58);
+  z-index: 1;
+}
+
+.banniere-apropos .conteneur {
+  position: relative;
+  z-index: 2;
+  max-width: 820px;
+}
+
+.banniere-apropos h1 {
+  font-size: 2.6rem;
+  font-weight: 700;
+  color: var(--couleur-blanc);
+  margin-bottom: 24px;
+}
+
+.banniere-apropos p {
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.section-apropos {
+  padding: 51px 150px;
+  background-color: var(--marron)
+}
+
+.grille-apropos {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  align-items: center;
+  gap: 64px;
+}
+
+.apropos-visuel {
+  display: flex;
+  justify-content: center;
+}
+
+.photo-profil {
+  width: 370px;
+  height: 370px;
+  border-radius: var(--rayon-bouton);
+  object-fit: cover;
+  border: 3px solid rgba(255, 255, 255, 0.22);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
+}
+
+.apropos-contenu {
+  display: flex;
+  flex-direction: column;
+  gap: 31px;
+}
+
+.bloc-apropos {
+  display: flex;
+  flex-direction: column;
+  gap: 31px;
+}
+.bloc-apropos h2 {
+  font-size: 32px;
+  font-weight: 600;
+  color: var(--blanc);
+}
+
+.bloc-apropos p {
+  font-size: 20px;
+  color: var(--blanc);
+}
+
 /* ===== FORMULAIRES ===== */
 
 
