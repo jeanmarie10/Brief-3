@@ -485,7 +485,112 @@ header {
 }
 
 /* ===== FORMULAIRES ===== */
+.section-contact {
+  background-color: var(--vert-clair);
+  padding: 72px 0 96px;
+}
 
+.carte-contact {
+  background-color: var(--blanc);
+  border-radius: var(--rayon);
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 48px 64px 56px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.titre-contact {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--marron);
+  margin-bottom: 40px;
+}
+
+.grille-formulaire {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px 28px;
+}
+
+.champ-formulaire, .champ-large {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.champ-large {
+  grid-column: 1 / -1;
+}
+
+.champ-large label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--texte);
+}
+
+.champ-large input,
+.champ-formulaire input,
+.champ-formulaire select,
+.champ-large select,
+.champ-large textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #9e968d;
+  border-radius: 8px;
+  font-size: 12px;
+  color: var(--texte);
+  background-color: var(--blanc);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.champ-large textarea {
+  resize: vertical;
+  min-height: 150px;
+}
+
+.champ-large input:focus,
+.champ-large select:focus,
+.champ-large textarea:focus {
+  outline: none;
+  border-color: var(--marron);
+  box-shadow: 0 0 0 2px rgba(75, 49, 27, 0.15);
+}
+
+.pied-formulaire {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 8px;
+}
+
+.case-consentement {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 16px;
+  color: var(--texte);
+  cursor: pointer;
+}
+
+.case-consentement input[type="checkbox"] {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  accent-color: var(--marron);
+  cursor: pointer;
+}
+
+.bouton-envoyer {
+  border: none;
+  background-color: var(--marron);
+  color: var(--blanc);
+  padding: 10px 24px;
+  font-size: 12px;
+  letter-spacing: 0.6px;
+  border-radius: 8px;
+}
 
 /* ===== PIED DE PAGE ===== */
 footer {

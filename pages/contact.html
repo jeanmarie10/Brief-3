@@ -28,14 +28,60 @@
   </header>
 
   <main>
-    <h1>Contact</h1>
-
     <!-- TODO :
       Formulaire de contact amélioré : en plus du nom, de l'e-mail et du message,
       ajoutez des champs utiles aux visiteurs (profil, objet de la demande,
       culture concernée…). Chaque champ a son <label>. La validation et les
       messages sont gérés en JavaScript (section FORMULAIRE DE CONTACT de js/script.js).
     -->
+       <section class="section-contact">
+      <div class="conteneur">
+        <div class="carte-contact">
+          <h1 class="titre-contact">Contactez-nous</h1>
+          <form action="#" method="post" class="formulaire-contact">
+            <div class="grille-formulaire">
+              <div class="champ-formulaire">
+                <label for="nom">Nom *</label>
+                <input type="text" id="nom" name="nom" required>
+              </div>
+              <div class="champ-formulaire">
+                <label for="prenom">Prénom *</label>
+                <input type="text" id="prenom" name="prenom" required>
+              </div>
+              <div class="champ-formulaire">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" required>
+              </div>
+              <div class="champ-formulaire">
+                <label for="telephone">Téléphone</label>
+                <input type="tel" id="telephone" name="telephone">
+              </div>
+              <div class="champ-formulaire">
+                <label for="profil">Vous êtes *</label>
+                <select id="profil" name="profil" required>
+                  <option value="" disabled selected>Sélectionnez votre profil</option>
+                  <option value="eleve">Élève / Apprenant</option>
+                  <option value="agriculteur">Agriculteur</option>
+                  <option value="enseignant">Enseignant / Formateur</option>
+                  <option value="autre">Autre</option>
+                </select>
+              </div>
+              <div class="champ-large">
+                <label for="message">Message *</label>
+                <textarea id="message" name="message" rows="6" required></textarea>
+              </div>
+              <div class="pied-formulaire">
+                <label class="case-consentement" for="consentement">
+                  <input type="checkbox" id="consentement" name="consentement" required>
+                  <span>J'accepte que mes informations soient utilisées pour répondre à ma demande. *</span>
+                </label>
+                <button type="submit" class="bouton-envoyer">ENVOYER</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer>
