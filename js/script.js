@@ -19,7 +19,32 @@
 // =========================================================
 
 // ===== MENU =====
+document.addEventListener("DOMContentLoaded", () => {
 
+  const boutonMenu = document.querySelector(".bouton-menu");
+  const navigation = document.querySelector(".navigation-principale");
+
+  if (boutonMenu && navigation) {
+    boutonMenu.addEventListener("click", () => {
+      const estOuvert = navigation.classList.toggle("ouvert");
+      boutonMenu.classList.toggle("actif", estOuvert);
+      boutonMenu.setAttribute("aria-expanded", String(estOuvert));
+      boutonMenu.setAttribute(
+        "aria-label",
+        estOuvert ? "Fermer le menu" : "Ouvrir le menu"
+      );
+    });
+
+    // Fermer le menu quand on clique sur un lien
+    navigation.querySelectorAll("a").forEach((lien) => {
+      lien.addEventListener("click", () => {
+        navigation.classList.remove("ouvert");
+        boutonMenu.classList.remove("actif");
+        boutonMenu.setAttribute("aria-expanded", "false");
+      });
+    });
+  }
+});
 
 // ===== OUTIL DE RECOMMANDATION (pages/recommandation.html) =====
 
